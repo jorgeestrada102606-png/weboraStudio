@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "http://weborastudios.com/*"
+  to = "https://www.weborastudios.com/:splat"
+  status = 301
+  force = true
